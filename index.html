@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Etesh Singh — Full-Stack Developer</title>
+  <meta name="description" content="Etesh Singh — 3rd Year B.Tech CSE Student and Full-Stack Developer. Specializing in Python, Flask, WebRTC, Node.js and scalable backend systems." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Page loader -->
+  <div id="loader">
+    <div class="loader-text">
+      <span style="animation-delay:0s">E</span><span style="animation-delay:.05s">t</span><span style="animation-delay:.10s">e</span><span style="animation-delay:.15s">s</span><span style="animation-delay:.20s">h</span><span style="animation-delay:.28s;margin-left:16px">S</span><span style="animation-delay:.33s">i</span><span style="animation-delay:.38s">n</span><span style="animation-delay:.43s">g</span><span style="animation-delay:.48s">h</span>
+    </div>
+  </div>
+
+  <!-- Scroll progress -->
+  <div id="progress-line"></div>
+
+  <!-- Custom cursor -->
+  <div class="cursor-dot"  id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ===== NAV ===== -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">Etesh.dev</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about"       class="nav-link">About</a></li>
+      <li><a href="#skills"      class="nav-link">Skills</a></li>
+      <li><a href="#experience"  class="nav-link">Experience</a></li>
+      <li><a href="#projects"    class="nav-link">Projects</a></li>
+      <li><a href="#education"   class="nav-link">Education</a></li>
+      <li><a href="#contact"     class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="themeToggle" class="theme-toggle-btn" aria-label="Toggle visual theme">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <a href="mailto:eteshsingh2005@gmail.com" class="nav-cta">
+        <i class="fa-solid fa-paper-plane"></i> Hire Me
+      </a>
+    </div>
+    <div class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-headline" id="heroHeadline">
+      <div class="hero-intro-name">Etesh Singh</div>
+      <!-- Line 1 -->
+      <div class="hero-line">
+        <span class="deco-star">✦</span>
+        FULL-STACK
+      </div>
+      <!-- Line 2 -->
+      <div class="hero-line hero-line-2">
+        DEVELOPER
+        <span class="deco-bolt">⚡</span>
+      </div>
+    </div>
+
+    <!-- Portrait photo — zooms on scroll, clipped inside hero -->
+    <div class="hero-photo-wrap" id="heroPhoto">
+      <img src="avatar.jpg" alt="Etesh Singh" />
+    </div>
+
+    <!-- Footer bar -->
+    <div class="hero-footer" id="heroFooter">
+      <span class="hero-year">©2025</span>
+      <span class="hero-since">/CREATING SINCE 2023</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT — directly after hero ===== -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <!-- Left -->
+        <div class="about-left reveal-left">
+          <div class="about-hey">Hey!</div>
+          <p class="about-left-text">
+            I'm Etesh, a builder based in Lucknow, currently pursuing B.Tech CSE at Shri Ramswaroop Memorial College of Engineering &amp; Management.
+          </p>
+        </div>
+
+        <!-- Center photo — invisible ghost placeholder, floatingPhoto overlays this -->
+        <div class="about-center reveal" id="aboutPhotoTarget">
+          <div class="about-center-ghost" id="aboutGhost"></div>
+        </div>
+
+        <!-- Right -->
+        <div class="about-right reveal">
+          <p class="about-right-text">
+            I'm a full-stack developer with hands-on internship experience building production web applications. Proficient in Python, Flask, WebRTC, Socket.IO, and modern JavaScript frameworks.
+          </p>
+          <p class="about-right-text">
+            Passionate about building scalable, performant web solutions. Seeking full-stack or backend development opportunities to apply and grow my technical expertise.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-bullet">✦</span>
+              <div><strong>API Development:</strong> Design secure, structured, and fast RESTful endpoints.</div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-bullet">✦</span>
+              <div><strong>Real-Time Systems:</strong> WebSockets (Socket.IO) and WebRTC chunking for low-latency actions.</div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-bullet">✦</span>
+              <div><strong>Scalable Backends:</strong> Structured databases, SQLAlchemy optimization, and server workflows.</div>
+            </div>
+          </div>
+          <span class="cta-link" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+            Get In Touch
+            <span class="cta-arrow"><i class="fa-solid fa-arrow-up-right"></i></span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee-section" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-item"><span class="marquee-dot"></span>Full-Stack Development</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Python &amp; Flask</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>WebRTC &amp; Real-Time Apps</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Node.js &amp; Express</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>REST APIs</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Socket.IO</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Full-Stack Development</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Python &amp; Flask</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>WebRTC &amp; Real-Time Apps</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Node.js &amp; Express</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>REST APIs</div>
+      <div class="marquee-item"><span class="marquee-dot"></span>Socket.IO</div>
+    </div>
+  </div>
+
+  <!-- ===== QUOTE ===== -->
+  <div class="quote-section" id="quoteSection">
+    <p class="quote-text" id="quoteText">
+      Building high-performance backend systems and clean, intuitive interfaces. From optimizing low-latency database queries with Flask to implementing real-time Socket.IO and WebRTC connections, I focus on turning complex technical challenges into simple, robust digital solutions.
+    </p>
+  </div>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-label reveal">Tech Stack</div>
+      <h2 class="section-big-title reveal">What I work <em>with</em></h2>
+
+      <div class="skills-wrap">
+        <div class="skill-row reveal d1">
+          <div class="skill-name">Languages</div>
+          <div class="skill-tags-inline">
+            <span class="skill-tag-pill">Python</span>
+            <span class="skill-tag-pill">C++</span>
+            <span class="skill-tag-pill">JavaScript</span>
+          </div>
+          <span class="skill-num">01</span>
+        </div>
+        <div class="skill-row reveal d2">
+          <div class="skill-name">Frontend</div>
+          <div class="skill-tags-inline">
+            <span class="skill-tag-pill">HTML</span>
+            <span class="skill-tag-pill">CSS</span>
+            <span class="skill-tag-pill">JavaScript</span>
+            <span class="skill-tag-pill">React</span>
+            <span class="skill-tag-pill">Bootstrap</span>
+            <span class="skill-tag-pill">UI/UX</span>
+          </div>
+          <span class="skill-num">02</span>
+        </div>
+        <div class="skill-row reveal d3">
+          <div class="skill-name">Backend</div>
+          <div class="skill-tags-inline">
+            <span class="skill-tag-pill">Flask</span>
+            <span class="skill-tag-pill">Django</span>
+            <span class="skill-tag-pill">FastAPI</span>
+            <span class="skill-tag-pill">Node.js</span>
+            <span class="skill-tag-pill">Express.js</span>
+          </div>
+          <span class="skill-num">03</span>
+        </div>
+        <div class="skill-row reveal d1">
+          <div class="skill-name">Database</div>
+          <div class="skill-tags-inline">
+            <span class="skill-tag-pill">MySQL</span>
+            <span class="skill-tag-pill">MongoDB</span>
+            <span class="skill-tag-pill">SQLAlchemy</span>
+          </div>
+          <span class="skill-num">04</span>
+        </div>
+        <div class="skill-row reveal d2">
+          <div class="skill-name">Technologies</div>
+          <div class="skill-tags-inline">
+            <span class="skill-tag-pill">WebRTC</span>
+            <span class="skill-tag-pill">Socket.IO</span>
+            <span class="skill-tag-pill">Web Workers</span>
+            <span class="skill-tag-pill">REST APIs</span>
+          </div>
+          <span class="skill-num">05</span>
+        </div>
+        <div class="skill-row reveal d3">
+          <div class="skill-name">Tools</div>
+          <div class="skill-tags-inline">
+            <span class="skill-tag-pill">Git</span>
+            <span class="skill-tag-pill">GitHub</span>
+            <span class="skill-tag-pill">Excel</span>
+            <span class="skill-tag-pill">Render</span>
+          </div>
+          <span class="skill-num">06</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FUTURE FOCUS ===== -->
+  <section id="future-focus">
+    <div class="container">
+      <div class="section-label reveal">Growth</div>
+      <h2 class="section-big-title reveal">Future <em>focus</em></h2>
+      
+      <div class="focus-grid">
+        <!-- Focus 1: AI/ML -->
+        <div class="focus-card reveal d1">
+          <div class="focus-glow-orb"></div>
+          <div class="focus-body">
+            <span class="focus-icon"><i class="fa-solid fa-brain"></i></span>
+            <h3 class="focus-title">AI / Machine Learning</h3>
+            <p class="focus-desc">Exploring deep neural networks, predictive models, and pattern classification systems to build intelligence into core applications.</p>
+          </div>
+        </div>
+
+        <!-- Focus 2: Data Analytics -->
+        <div class="focus-card reveal d2">
+          <div class="focus-glow-orb"></div>
+          <div class="focus-body">
+            <span class="focus-icon"><i class="fa-solid fa-chart-line"></i></span>
+            <h3 class="focus-title">Data Analytics</h3>
+            <p class="focus-desc">Designing pipelines to transform unstructured data streams into clear, interactive insights and metrics that drive product strategy.</p>
+          </div>
+        </div>
+
+        <!-- Focus 3: Generative AI -->
+        <div class="focus-card reveal d3">
+          <div class="focus-glow-orb"></div>
+          <div class="focus-body">
+            <span class="focus-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+            <h3 class="focus-title">Generative AI</h3>
+            <p class="focus-desc">Implementing Retrieval-Augmented Generation (RAG) models, custom prompt engineering, and intelligent agents driven by LLM APIs.</p>
+          </div>
+        </div>
+
+        <!-- Focus 4: System Design -->
+        <div class="focus-card reveal d4">
+          <div class="focus-glow-orb"></div>
+          <div class="focus-body">
+            <span class="focus-icon"><i class="fa-solid fa-network-wired"></i></span>
+            <h3 class="focus-title">System Design</h3>
+            <p class="focus-desc">Focusing on high-concurrency microservice architectures, caching policies, queue managers, and robust cloud scaling patterns.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-label reveal">Work</div>
+      <h2 class="section-big-title reveal">Where I've <em>worked</em></h2>
+
+      <div class="exp-timeline">
+        <!-- Experience Item 1 -->
+        <div class="exp-item reveal">
+          <div class="exp-timeline-marker">
+            <div class="exp-timeline-dot"></div>
+            <div class="exp-timeline-line"></div>
+          </div>
+          
+          <div class="exp-meta">
+            <div class="exp-company">SRDT Pvt. Ltd.</div>
+            <div class="exp-period"><i class="fa-regular fa-calendar-days"></i> Jan 2025 — Apr 2025</div>
+          </div>
+          
+          <div class="exp-content">
+            <h3 class="exp-role">Python Full-Stack Intern</h3>
+            <div class="exp-points-list">
+              <p class="exp-point">Developed and optimised backend features using Flask, improving API response handling and reducing query latency for database operations via SQLAlchemy.</p>
+              <p class="exp-point">Built and integrated authentication modules and RESTful APIs, serving as core components of the production application.</p>
+              <p class="exp-point">Enhanced debugging workflows and deployed application features in a production-like environment, contributing to a more stable CI/CD process.</p>
+            </div>
+            
+            <div class="exp-tech-tags">
+              <span class="exp-tech-tag">Python</span>
+              <span class="exp-tech-tag">Flask</span>
+              <span class="exp-tech-tag">SQLAlchemy</span>
+              <span class="exp-tech-tag">REST APIs</span>
+              <span class="exp-tech-tag">Git &amp; CI/CD</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-label reveal">Work</div>
+      <h2 class="section-big-title reveal">Things I've <em>built</em></h2>
+
+      <div class="projects-grid">
+
+        <!-- Project 1: Fitness Tracker -->
+        <div class="proj-card reveal d1">
+          <div class="proj-thumb">
+            <img src="proj_fitness.png" alt="Fitness Tracker & AI Diet Planner" />
+            <div class="proj-thumb-overlay">
+              <span class="proj-thumb-btn live"><i class="fa-solid fa-globe"></i> View Project</span>
+              <a href="https://github.com/akatsukiCoder05" target="_blank" rel="noopener" class="proj-thumb-btn gh"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-card-top">
+              <div class="proj-card-name">Fitness Tracker &amp; AI Diet Planner</div>
+              <div class="proj-card-links">
+                <a href="https://github.com/akatsukiCoder05" target="_blank" rel="noopener" class="proj-icon-link" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <p class="proj-card-desc">Full-stack web app for tracking workouts, calories &amp; daily activity targeting 100+ users. Integrated AI-driven personalised diet recommendations and dynamic workout suggestions.</p>
+            <div class="proj-tags">
+              <span class="proj-tag-sm">Flask</span>
+              <span class="proj-tag-sm">SQLAlchemy</span>
+              <span class="proj-tag-sm">Bootstrap</span>
+              <span class="proj-tag-sm">AI APIs</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Tranzo -->
+        <div class="proj-card reveal d2">
+          <div class="proj-thumb">
+            <img src="proj_tranzo.png" alt="Tranzo P2P File Transfer" />
+            <div class="proj-thumb-overlay">
+              <a href="https://tranzo.onrender.com" target="_blank" rel="noopener" class="proj-thumb-btn live"><i class="fa-solid fa-globe"></i> Live Demo</a>
+              <a href="https://github.com/akatsukiCoder05" target="_blank" rel="noopener" class="proj-thumb-btn gh"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-card-top">
+              <div class="proj-card-name">Tranzo — P2P File Transfer</div>
+              <div class="proj-card-links">
+                <a href="https://tranzo.onrender.com" target="_blank" rel="noopener" class="proj-icon-link" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <a href="https://github.com/akatsukiCoder05" target="_blank" rel="noopener" class="proj-icon-link" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <p class="proj-card-desc">Real-time peer-to-peer file sharing platform with integrated chat, handling large transfers via WebRTC chunking. Room-based connection system using Socket.IO &amp; Node.js.</p>
+            <div class="proj-tags">
+              <span class="proj-tag-sm">WebRTC</span>
+              <span class="proj-tag-sm">Socket.IO</span>
+              <span class="proj-tag-sm">Node.js</span>
+              <span class="proj-tag-sm">Express.js</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: AI Job Seeker -->
+        <div class="proj-card reveal d3">
+          <div class="proj-thumb">
+            <img src="proj_ai_job_seeker.png" alt="AI Job Seeker" />
+            <div class="proj-thumb-overlay">
+              <a href="https://ai-job-seeker-eight.vercel.app/" target="_blank" rel="noopener" class="proj-thumb-btn live"><i class="fa-solid fa-globe"></i> Live Demo</a>
+              <a href="https://github.com/akatsukiCoder05" target="_blank" rel="noopener" class="proj-thumb-btn gh"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-card-top">
+              <div class="proj-card-name">AI Job Seeker</div>
+              <div class="proj-card-links">
+                <a href="https://ai-job-seeker-eight.vercel.app/" target="_blank" rel="noopener" class="proj-icon-link" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <a href="https://github.com/akatsukiCoder05" target="_blank" rel="noopener" class="proj-icon-link" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <p class="proj-card-desc">AI-powered job matching platform for fresh graduates with resume parsing, ATS scoring, and one-click applications. Helps candidates find relevant jobs through intelligent matching algorithms.</p>
+            <div class="proj-tags">
+              <span class="proj-tag-sm">React</span>
+              <span class="proj-tag-sm">AI/ML</span>
+              <span class="proj-tag-sm">Vite</span>
+              <span class="proj-tag-sm">REST APIs</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Fair Guard AI -->
+        <div class="proj-card reveal d4">
+          <div class="proj-thumb">
+            <img src="proj_fair_guard.png" alt="Fair Guard AI" />
+            <div class="proj-thumb-overlay">
+              <a href="https://fair-guard-ai.onrender.com/" target="_blank" rel="noopener" class="proj-thumb-btn live"><i class="fa-solid fa-globe"></i> Live Demo</a>
+              <a href="https://github.com/akatsukiCoder05" target="_blank" rel="noopener" class="proj-thumb-btn gh"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-card-top">
+              <div class="proj-card-name">Fair Guard AI</div>
+              <div class="proj-card-links">
+                <a href="https://fair-guard-ai.onrender.com/" target="_blank" rel="noopener" class="proj-icon-link" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <a href="https://github.com/akatsukiCoder05" target="_blank" rel="noopener" class="proj-icon-link" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <p class="proj-card-desc">AI-powered fairness &amp; bias detection platform that analyses data and models for ethical compliance. Real-time risk assessment with detailed reporting and actionable insights.</p>
+            <div class="proj-tags">
+              <span class="proj-tag-sm">Python</span>
+              <span class="proj-tag-sm">Flask</span>
+              <span class="proj-tag-sm">AI/ML</span>
+              <span class="proj-tag-sm">Render</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education">
+    <div class="container">
+      <div class="section-label reveal">Education</div>
+      <h2 class="section-big-title reveal">Academic <em>journey</em></h2>
+
+      <div class="edu-items">
+        <div class="edu-row reveal d1">
+          <div class="edu-period-label">2023 — Present</div>
+          <div>
+            <div class="edu-degree">B.Tech — Computer Science Engineering (3rd Year)</div>
+            <div class="edu-school">Shri Ramswaroop Memorial College of Engineering &amp; Management, Lucknow, UP</div>
+          </div>
+        </div>
+        <div class="edu-row reveal d2">
+          <div class="edu-period-label">Completed</div>
+          <div>
+            <div class="edu-degree">Senior Secondary (XII) &amp; Secondary (X)</div>
+            <div class="edu-school">AVMD Institute, Etmadpur, Agra</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACHIEVEMENTS ===== -->
+  <section id="achievements">
+    <div class="container">
+      <div class="section-label reveal">Activities</div>
+      <h2 class="section-big-title reveal">Beyond <em>the code</em></h2>
+
+      <div class="ach-grid">
+        <div class="ach-card reveal d1">
+          <div class="ach-num">01</div>
+          <div class="ach-body">
+            <div class="ach-title">Smart India Hackathon (SIH)</div>
+            <div class="ach-desc">Participated in national-level government hackathon with competitive selection process.</div>
+          </div>
+        </div>
+        <div class="ach-card reveal d2">
+          <div class="ach-num">02</div>
+          <div class="ach-body">
+            <div class="ach-title">Google Solution Challenge</div>
+            <div class="ach-desc">Submitted a project addressing a real-world UN SDG problem as a contributor.</div>
+          </div>
+        </div>
+        <div class="ach-card reveal d3">
+          <div class="ach-num">03</div>
+          <div class="ach-body">
+            <div class="ach-title">Gen AI Study Jam — GDG</div>
+            <div class="ach-desc">Completed certified training on Generative AI fundamentals by Google Developer Group.</div>
+          </div>
+        </div>
+        <div class="ach-card reveal d4">
+          <div class="ach-num">04</div>
+          <div class="ach-body">
+            <div class="ach-title">Nexus College Community</div>
+            <div class="ach-desc">Active Technical Member — organise and contribute to tech events and peer collaboration.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-label reveal">Contact</div>
+      <div class="contact-big reveal">
+        Let's work<br><em>together</em>
+      </div>
+      <div class="contact-row">
+        <div class="contact-links reveal">
+          <a class="contact-link" href="mailto:eteshsingh2005@gmail.com">
+            <span class="contact-link-icon"><i class="fa-solid fa-envelope"></i></span>
+            eteshsingh2005@gmail.com
+          </a>
+          <a class="contact-link" href="tel:+918791111634">
+            <span class="contact-link-icon"><i class="fa-solid fa-phone"></i></span>
+            +91 8791111634
+          </a>
+          <a class="contact-link" href="https://linkedin.com/in/Etesh%20Singh" target="_blank" rel="noopener">
+            <span class="contact-link-icon"><i class="fa-brands fa-linkedin-in"></i></span>
+            linkedin.com/in/Etesh Singh
+          </a>
+          <a class="contact-link" href="https://github.com/akatsukiCoder05" target="_blank" rel="noopener">
+            <span class="contact-link-icon"><i class="fa-brands fa-github"></i></span>
+            github.com/akatsukiCoder05
+          </a>
+          <div class="contact-link">
+            <span class="contact-link-icon"><i class="fa-solid fa-location-dot"></i></span>
+            Lucknow, Uttar Pradesh
+          </div>
+        </div>
+        <div class="contact-ctas reveal">
+          <a class="btn-dark" href="mailto:eteshsingh2005@gmail.com">
+            <i class="fa-solid fa-paper-plane"></i> Send Email
+          </a>
+          <a class="btn-outline-white" href="https://github.com/akatsukiCoder05" target="_blank" rel="noopener">
+            <i class="fa-brands fa-github"></i> GitHub Profile
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <span class="footer-copy">© 2025 Etesh Singh — Lucknow, Uttar Pradesh</span>
+    <span class="footer-back" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to top ↑</span>
+  </footer>
+
+  <!-- ===== FLOATING MERGE PHOTO ===== -->
+  <!-- Single photo that animates: small (hero) → large (about section) -->
+  <div id="floatingPhoto">
+    <img src="avatar.jpg" alt="Etesh Singh" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
